@@ -1,1 +1,1 @@
-Welcome to the SmsTools wiki!
+Welcome to the SmsToolset wiki!
