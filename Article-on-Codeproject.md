@@ -1,0 +1,2 @@
+If you are looking for introduction to library's documentation, please visit codeproject at:
+[SmsToolset library for sending sms over GSM network using PDU format](http://www.codeproject.com/Articles/1097367/SmsToolset-library-for-sending-sms-over-GSM-networ)
